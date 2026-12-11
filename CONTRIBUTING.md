@@ -2,7 +2,7 @@
 
 First off, thank you for considering contributing to BlackRock Terminal Lite. It's people like you that make open-source platforms a great community.
 
-## 1. Where do I go from here?
+## 1. Where do I go from here?.
 
 If you've noticed a bug or have a feature request, make sure to check our [Issues](../../issues) page to see if someone else has already created a ticket. If not, go ahead and make one!
 
