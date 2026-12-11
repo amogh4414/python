@@ -150,7 +150,7 @@ export function ValuationLab({ company }: { company: Record<string, any> }) {
           </div>
         </div>
 
-        {/* Right: Sensitivity Heatmap */}
+        {/* Right: Sensitivity aaaaaHeatmap */}
         <div className="lg:col-span-6 min-w-0">
           <h3 className="text-[10px] font-bold uppercase tracking-widest text-[#666666] border-b border-[#E5E5E5] pb-2 mb-6 truncate">Sensitivity: Growth vs WACC</h3>
           <div className="overflow-x-auto">
